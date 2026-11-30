@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="100" fill="#111820"/>
+<path d="M75 350h362v45H75z" fill="#d4a85f"/>
+<path d="M100 350V210l70-70 70 70v140M260 350V160l75-55 75 55v190" fill="#344b5a" stroke="#e5edf1" stroke-width="12"/>
+<path d="M130 245h35v45h-35zm80 0h35v45h-35zm80-35h35v45h-35zm75 0h35v45h-35z" fill="#e5c987"/>
+<text x="256" y="455" font-family="Arial,sans-serif" font-size="44" font-weight="900" text-anchor="middle" fill="#fff">LIBERTY</text>
+</svg>
